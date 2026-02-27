@@ -1,0 +1,5 @@
+{
+  "name": "AI Career Coach",
+  "description": "An AI-powered platform for resume analysis, job recommendations, and virtual interview simulations.",
+  "requestFramePermissions": ["microphone"]
+}
